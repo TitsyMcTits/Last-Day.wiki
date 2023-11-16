@@ -3,6 +3,7 @@ I have never made a game before and plan on doing one by myself by the 1st of De
 # Where I'm at right now.
 Free resources to use so far Godot, Audacity, Blender, and GIMP. ScreenToGif for screenshotting troubleshooting issues. 
 Still grinding away at a tutorial about Godot... 
+
 ## Game engine 
 I am thinking about using Godot or Unreal. Leaning more towards Godot due to it seeming like a more independent open source engine.
 Unreal is considerable due to it being a little more accessible in assets and tutorials, maybe longevity as well. I just feel overwhelmed from its workflow.
