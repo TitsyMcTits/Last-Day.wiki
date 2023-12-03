@@ -12,3 +12,4 @@ I guess it's about being an old grizzled cop on his last day of retirement in a 
 * I still don't know what gameplay style I even want. I can make whatever I want but don't want to be foolish in my goals. End goal would definitely be a 1st/3rd person 3d/VR open world multiplayer synergy and chaos simulator. `I guess that meaning a game where people can build dimensions together by what they code into the game space and how they interact with people` _I guess everyone just wants the metaverse already..._
 ### Gameplay Loop ?
 Idk what gameplay I even feel like making let alone the core gameplay. 
+Need to brainstorm what kind of game I even want to make
