@@ -1,8 +1,7 @@
 Welcome to the Last-Day wiki!
 More like my log for making my first game
 # Where I'm at right now.
-Free resources to use so far Godot, Audacity, Blender, and GIMP. ScreenToGif for screenshotting troubleshooting issues. 
-Still grinding away at a tutorial about Godot... 
+Started making a pixel cop character. I want to make it a voxel but that is difficult. I might buy Aesprite for $20 on steam. 
 
 ## Game engine 
 I am thinking about using Godot or Unreal. Leaning more towards Godot due to it seeming like a more independent open source engine.
